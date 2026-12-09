@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `cartouche` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # cartouche
 
 **Safe XML parsing that proves — in CI — the XXE attack is real and that the hardened parser refuses it.**
